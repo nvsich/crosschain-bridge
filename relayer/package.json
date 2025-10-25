@@ -1,0 +1,22 @@
+{
+  "name": "crosschain-bridge-relayer",
+  "version": "1.0.0",
+  "description": "Crosschain bridge relayer server",
+  "main": "src/relayer.js",
+  "scripts": {
+    "start": "node src/relayer.js",
+    "dev": "nodemon src/relayer.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "ethers": "^6.8.1",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["blockchain", "bridge", "crosschain", "ethereum"],
+  "author": "",
+  "license": "MIT"
+}

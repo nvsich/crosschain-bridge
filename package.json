@@ -1,0 +1,16 @@
+{
+  "name": "crosschain-bridge",
+  "version": "1.0.0",
+  "description": "Crosschain bridge smart contracts",
+  "scripts": {
+    "test": "forge test",
+    "build": "forge build",
+    "deploy:sepolia": "forge script script/Deploy.s.sol --rpc-url $SEPOLIA_RPC --private-key $SEPOLIA_PRIVATE_KEY --broadcast --verify",
+    "deploy:bnb": "forge script script/Deploy.s.sol --rpc-url $BNB_TESTNET_RPC --private-key $BNB_TESTNET_PRIVATE_KEY --broadcast --verify",
+    "setup:relayer": "forge script script/SetupRelayer.s.sol --rpc-url $RPC_URL --private-key $PRIVATE_KEY --broadcast",
+    "test:deposit": "forge script script/TestDeposit.s.sol --rpc-url $RPC_URL --private-key $USER_PRIVATE_KEY --broadcast"
+  },
+  "keywords": ["blockchain", "bridge", "crosschain", "ethereum", "solidity"],
+  "author": "",
+  "license": "MIT"
+}
